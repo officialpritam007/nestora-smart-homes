@@ -1,49 +1,368 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Nestora Smart Homes — Homes that think ahead.</title><meta name="description" content="A complete smart-home property website with searchable listings, a mortgage estimator, tour booking and automation packages — a buyer can rebrand it b"/></head><body>
-<header><div class="nav"><a class="brand" id="brand-name" href="#top">Brand</a>
-<button class="chip" id="menu" aria-label="Toggle menu">Menu</button>
-<nav id="main-nav"><a href="#catalogue-section">Explore</a><a href="#features-section">Features</a><a href="#calculator">Calculator</a><a href="#packages-section">Packages</a><a href="#faq">FAQ</a><a href="#enquiry-section">Enquire</a></nav>
-<button class="basket-btn" id="basket-open">Basket (<span id="basket-count">0</span>)</button></div></header>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Nestora — The quiet house</title>
+<meta name="description" content="Nestora designs residences where light, climate, sound and security are composed into the architecture — no screens on the wall, no noise in the room."/>
+<meta name="theme-color" content="#f3eee5"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23a67c3f' stroke-width='2'/%3E%3C/svg%3E"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://nestorahomes.in/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Nestora — The quiet house"/>
+<meta property="og:description" content="Nestora designs residences where light, climate, sound and security are composed into the architecture — no screens on the wall, no noise in the room."/>
+<meta property="og:image" content="https://nestorahomes.in/og.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nestora — The quiet house"/>
+<meta name="twitter:description" content="Nestora designs residences where light, climate, sound and security are composed into the architecture — no screens on the wall, no noise in the room."/>
+<meta name="twitter:image" content="https://nestorahomes.in/og.jpg"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nestora","url":"https://nestorahomes.in/","email":"studio@nestorahomes.in","description":"Residences where light, climate, sound and security are composed into the architecture.","areaServed":["Mumbai","Bengaluru","Goa"]}</script>
+<link rel="manifest" href="./manifest.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<noscript><style id="premium-noscript">.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to content</a>
+<header class="masthead">
+  <a class="wordmark" href="#top">Nestora<sup>®</sup></a>
+  <p class="mast-note">Residences, composed<br/>Est. MMXXVI</p>
+  <nav aria-label="Primary">
+    <a href="#philosophy">Philosophy</a><a href="#gallery">Rooms</a>
+    <a href="#configure">Configure</a><a href="#editions">Editions</a><a href="#ledger">Ledger</a>
+  </nav>
+  <a class="mast-cta" href="#enquire">Private viewing</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <a href="#philosophy">Philosophy</a><a href="#gallery">Rooms</a>
+  <a href="#configure">Configure</a><a href="#editions">Editions</a><a href="#ledger">House ledger</a><a href="#enquire">Private viewing</a>
+</nav>
 <main id="top">
-<section class="hero"><div class="wrap"><p class="kicker" id="kicker"></p><h1 id="hero-title"></h1><p class="lede" id="hero-lede"></p>
-<div class="actions"><a class="btn" href="#catalogue-section">Explore the catalogue</a><a class="btn ghost" href="#enquiry-section">Book / enquire</a></div></div></section>
-<div class="marquee" id="marquee" aria-hidden="true"></div>
-<section id="catalogue-section"><div class="wrap"><p class="kicker">Catalogue</p><h2>Explore, compare, add to basket</h2>
-<div class="toolbar" id="filters"></div>
-<div class="toolbar"><input id="search" type="search" placeholder="Search the catalogue…" aria-label="Search"/>
-<select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
-<div class="grid" id="catalogue"></div>
-<div class="result" id="detail-wrap" style="margin-top:26px"><div id="detail"></div></div></div></section>
-<section id="features-section"><div class="wrap"><p class="kicker">Why it works</p><h2>Built like a product, not a poster</h2><div class="grid" id="features"></div></div></section>
-<section id="calculator"><div class="wrap split"><div><p class="kicker">Interactive tool</p><h2>Monthly payment estimator</h2>
-<p>Move the sliders — the estimate updates instantly. Every number here is driven by the editable data file, so a buyer can retune it for their own market.</p></div>
-<div class="card"><label>Home price (₹ lakh) <input id="calc-a" type="range" min="1" max="100" value="12"/></label>
-<label style="margin-top:18px">Loan term (years) <input id="calc-b" type="range" min="1" max="52" value="6"/></label>
-<div class="result" id="calc-out" style="margin-top:20px"></div></div></div></section>
-<section id="packages-section"><div class="wrap"><p class="kicker">Packages</p><h2>Simple, honest pricing</h2>
-<label class="toggle"><input type="checkbox" id="annual" style="width:auto"/> Annual billing (two months free)</label>
-<div class="grid" id="packages"></div></div></section>
-<section id="faq"><div class="wrap"><p class="kicker">Questions</p><h2>Everything buyers ask first</h2><div id="faqs"></div></div></section>
-<section id="enquiry-section"><div class="wrap split"><div><p class="kicker">Get started</p><h2>Book, enquire, or ask anything</h2>
-<p id="contact-line"></p><p>The form validates in the browser and produces a clear confirmation summary. Connect it to email, a CRM or a booking system when you go live.</p>
-<div class="result" id="enquiry-result">Your confirmation summary will appear here.</div></div>
-<form id="enquiry" class="card" novalidate>
-<label>Your name <input name="name" required autocomplete="name"/></label>
-<label>Email <input name="email" type="email" required autocomplete="email"/></label>
-<label>Phone <input name="phone" type="tel" autocomplete="tel"/></label>
-<label>I am interested in <select name="interest"><option>Apartments</option><option>Villas</option><option>Studios</option><option>Penthouses</option><option>General enquiry</option></select></label>
-<label>Preferred date <input name="date" type="date"/></label>
-<label>Message <textarea name="message" rows="4" placeholder="Tell us what you need…"></textarea></label>
-<button class="btn" type="submit">Send enquiry</button></form></div></section>
+  <section class="hero">
+    <div class="hero-meta reveal"><span>N° 01 — The dusk residence</span><span>Travertine · Oak · Brass</span><span>Scroll</span></div>
+    <h1 class="hero-title"><span class="line">The house</span><span class="line italic">that lowers</span><span class="line">its voice.</span></h1>
+    <div class="stage" id="heroStage" aria-label="Photograph of a Nestora residence at dusk. Move your pointer to look around the room.">
+      <div class="plane" id="heroPlane">
+        <img class="plane-img" src="./src/assets/residence-dusk.jpg" alt="A serene living room in ivory plaster, oak and travertine at dusk, opening to a garden and pool"/ loading="lazy" decoding="async">
+        <div class="plate plate-a" data-depth="46"><small>Scene — 19:42</small><strong>Evening</strong><span>Light 2700K · Shades drawn to the garden line</span></div>
+        <div class="plate plate-b" data-depth="82"><small>Climate</small><strong>22.5°</strong><span>Silent. No vents in sight.</span></div>
+        <div class="plate plate-c" data-depth="28"><small>Presence</small><strong>Two at home</strong><span>Perimeter armed, interior at rest</span></div>
+      </div>
+    </div>
+    <div class="hero-foot reveal">
+      <p class="lede">Nestora composes light, climate, sound and security into the architecture itself. One brass dial. No glowing rectangles on the wall. A home that notices, and says very little about it.</p>
+      <div class="hero-actions"><a class="btn-solid" href="#configure">Configure a residence</a><a class="btn-line" href="#philosophy">Read the philosophy</a></div>
+    </div>
+    <dl class="figures reveal">
+      <div><dt>Interfaces per room</dt><dd>One</dd></div>
+      <div><dt>Scenes composed</dt><dd>14</dd></div>
+      <div><dt>Standby draw</dt><dd>3.1 W</dd></div>
+      <div><dt>Install, from survey</dt><dd>6 weeks</dd></div>
+    </dl>
+  </section>
+
+  <section class="section" id="philosophy">
+    <div class="sec-head reveal"><span class="sec-no">I.</span><h2>Intelligence,<br/><em>kept out of sight.</em></h2>
+      <p>Most smart homes announce themselves. Nestora is specified with your architect, wired before the plaster, and finished in the materials already in the room.</p></div>
+    <ol class="ledger">
+      <li class="reveal"><span class="l-no">01</span><h3>Light, as a material</h3><p>Concealed sources wash stone and oak, tracking the hour. At dusk the house warms by degrees — never a switch, never a glare.</p><span class="l-spec">1800–4000K · DALI</span></li>
+      <li class="reveal"><span class="l-no">02</span><h3>One dial, every room</h3><p>A single machined-brass control, turned for warmth, pressed for scene. Guests understand it in seconds; nothing to learn, nothing to charge.</p><span class="l-spec">Brushed brass · Haptic detent</span></li>
+      <li class="reveal"><span class="l-no">03</span><h3>Climate without vents</h3><p>Radiant floors and shadow-gap air handling hold each room half a degree from its setting, in complete silence.</p><span class="l-spec">±0.5° · 19 dB</span></li>
+      <li class="reveal"><span class="l-no">04</span><h3>Security that rests</h3><p>Presence is read from the architecture — doors, glass, garden line. The house arms itself when the last person leaves, and says nothing when they return.</p><span class="l-spec">Local processing · No cloud video</span></li>
+    </ol>
+  </section>
+
+  <section class="section gallery-sec" id="gallery">
+    <div class="sec-head reveal"><span class="sec-no">II.</span><h2>Rooms,<br/><em>in the round.</em></h2>
+      <p>Drag to turn the residence. Each panel is a room as Nestora leaves it — composed, then quiet.</p></div>
+    <div class="drag-hint" aria-hidden="true"><span>← Drag →</span><span id="dragPos">Panel 1 / 5</span></div>
+    <div class="carousel-viewport" id="carouselViewport" tabindex="0" role="region" aria-label="Draggable three-dimensional gallery of Nestora rooms. Use left and right arrow keys to turn.">
+      <div class="carousel" id="carousel">
+        <figure class="panel"><img src="./src/assets/room-evening.jpg" alt="Serene bedroom in ivory plaster and oak at dusk, opening to the garden"/ loading="lazy" decoding="async"><figcaption><small>Room 01</small><strong>The sleeping room</strong><span>Scene: Dusk · 2700K</span></figcaption></figure>
+        <figure class="panel"><img src="./src/assets/detail-dial.jpg" alt="A hand turning the brushed-brass control dial set into travertine beside oak slats"/ loading="lazy" decoding="async"><figcaption><small>Detail</small><strong>The one dial</strong><span>Brushed brass, travertine</span></figcaption></figure>
+        <figure class="panel"><img src="./src/assets/brass-dial.jpg" alt="Machined brass dial set into travertine beside oak slats, morning light"/ loading="lazy" decoding="async"><figcaption><small>Room 02</small><strong>Morning, composed.</strong><span>One brass dial in travertine and oak, light tracking the hour.</span></figcaption></figure>
+        <figure class="panel"><img src="./src/assets/room-garden.jpg" alt="Garden reflecting pool and olive trees beside the residence at dusk"/ loading="lazy" decoding="async"><figcaption><small>Room 03</small><strong>The garden line</strong><span>Glass, pool, perimeter light</span></figcaption></figure>
+        <figure class="panel"><img src="./src/assets/detail-oak.jpg" alt="Smoked-oak and travertine kitchen with concealed light at dusk"/ loading="lazy" decoding="async"><figcaption><small>Room 04</small><strong>Oak and stone.</strong><span>The kitchen — smoked oak, travertine, concealed light.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section configure" id="configure">
+    <div class="sec-head reveal"><span class="sec-no">III.</span><h2>Configure<br/><em>your residence.</em></h2>
+      <p>An honest estimate, composed live. Final specification follows a survey with your architect — the figure below is the figure we would quote from.</p></div>
+    <div class="config-grid">
+      <form class="config-form reveal" id="configForm"><label class="lf-hp" aria-hidden="true">Leave this field empty<input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></label>
+        <fieldset><legend>Residence</legend>
+          <div class="choice-row" role="radiogroup" aria-label="Residence type">
+            <button type="button" class="choice" data-residence="apartment" role="radio" aria-checked="false">Apartment<small>from ₹18 lakh</small></button>
+            <button type="button" class="choice is-on" data-residence="villa" role="radio" aria-checked="true">Villa<small>from ₹42 lakh</small></button>
+            <button type="button" class="choice" data-residence="estate" role="radio" aria-checked="false">Estate<small>from ₹95 lakh</small></button>
+          </div></fieldset>
+        <div class="field">
+          <label for="rooms">Rooms composed <output id="roomsOut">8 rooms</output></label>
+          <input id="rooms" type="range" min="2" max="24" step="1" value="8"/>
+          <div class="range-scale"><span>2</span><span>24</span></div>
+        </div>
+        <fieldset><legend>Finish</legend>
+          <div class="choice-row" role="radiogroup" aria-label="Finish">
+            <button type="button" class="choice is-on" data-finish="travertine" role="radio" aria-checked="true">Travertine<small>included</small></button>
+            <button type="button" class="choice" data-finish="oak" role="radio" aria-checked="false">Smoked oak<small>+8%</small></button>
+            <button type="button" class="choice" data-finish="brass" role="radio" aria-checked="false">Solid brass<small>+14%</small></button>
+          </div></fieldset>
+        <fieldset><legend>Systems</legend>
+          <div class="toggle-list">
+            <label class="toggle"><span>Light composition<small>Concealed, hour-tracking</small></span><input type="checkbox" data-system="light" checked/><i></i></label>
+            <label class="toggle"><span>Silent climate<small>Radiant + shadow-gap air</small></span><input type="checkbox" data-system="climate" checked/><i></i></label>
+            <label class="toggle"><span>Perimeter security<small>Local processing only</small></span><input type="checkbox" data-system="security" checked/><i></i></label>
+            <label class="toggle"><span>Whole-house sound<small>Plaster-invisible speakers</small></span><input type="checkbox" data-system="sound"/><i></i></label>
+            <label class="toggle"><span>Garden &amp; pool<small>Irrigation, water, light</small></span><input type="checkbox" data-system="garden"/><i></i></label>
+          </div></fieldset>
+        <div class="field">
+          <label for="scene">Preview scene <output id="sceneOut">Evening</output></label>
+          <input id="scene" type="range" min="0" max="3" step="1" value="1"/>
+          <div class="range-scale"><span>Morning</span><span>Evening</span><span>Night</span><span>Away</span></div>
+        </div>
+      </form>
+      <aside class="config-result reveal" aria-live="polite">
+        <div class="scene-frame" id="sceneFrame">
+          <img id="sceneImg" src="./src/assets/scene-room.jpg" alt="Evening living room with a brass dial in the foreground, tinted by the selected scene"/ loading="lazy" decoding="async">
+          <div class="scene-tint" id="sceneTint"></div>
+          <p class="scene-caption"><span id="sceneName">Evening</span><span id="sceneTemp">2700K · 22.5°</span></p>
+        </div>
+        <p class="result-label">Composed estimate</p>
+        <p class="result-price" id="priceOut">₹58.6 lakh</p>
+        <p class="result-sub" id="priceSub">Your live estimate updates as you configure.</p>
+        <ul class="result-lines" id="priceLines"></ul>
+        <a class="btn-solid wide" id="requestSpec" href="#enquire">Request this specification</a>
+        <p class="fine">Includes design, hardware, installation and two years of care. Taxes extra. Survey confirms the final figure — it has never moved by more than 4%.</p>
+      </aside>
+    </div>
+  </section>
+
+  
+  <section class="sys-diagram reveal" aria-label="The system, in one view">
+    <p class="sys-eyebrow">The system, in one view</p>
+    <h2 class="sys-title">Four systems.<br/><em>One brass dial.</em></h2>
+    <div class="sys-track"><article class="sys-node"><span>01</span><h3>Light</h3><p>Hour-tracking, concealed sources wash stone and oak.</p></article><article class="sys-node"><span>02</span><h3>Climate</h3><p>Radiant floors, shadow-gap air, half a degree of truth.</p></article><article class="sys-node"><span>03</span><h3>Security</h3><p>Presence read from doors, glass and the garden line.</p></article><article class="sys-node"><span>04</span><h3>Sound</h3><p>Plaster-invisible speakers, tuned room by room.</p></article><article class="sys-node"><span>05</span><h3>The dial</h3><p>Turn for warmth. Press for scene. Nothing to learn.</p></article></div>
+  </section>
+  <section class="section" id="editions">
+    <div class="sec-head reveal"><span class="sec-no">IV.</span><h2>Three editions,<br/><em>one temperament.</em></h2></div>
+    <div class="editions">
+      <article class="edition reveal"><span class="e-no">Edition A</span><h3>Quiet</h3><p class="e-price">₹18 lakh <small>from</small></p>
+        <p>Light and climate for apartments, composed into existing joinery.</p>
+        <ul><li>Up to 6 rooms</li><li>One dial per room</li><li>8 scenes</li><li>2 years of care</li></ul>
+        <a href="#configure" data-edition="quiet">Configure Quiet →</a></article>
+      <article class="edition edition-main reveal"><span class="e-no">Edition B — Most specified</span><h3>Composed</h3><p class="e-price">₹42 lakh <small>from</small></p>
+        <p>The full residence: light, climate, security and sound, wired before plaster.</p>
+        <ul><li>Up to 14 rooms</li><li>Architect co-design</li><li>14 scenes</li><li>5 years of care</li></ul>
+        <a href="#configure" data-edition="composed">Configure Composed →</a></article>
+      <article class="edition reveal"><span class="e-no">Edition C</span><h3>Estate</h3><p class="e-price">₹95 lakh <small>from</small></p>
+        <p>House, garden, pool and guest wing under one quiet temperament.</p>
+        <ul><li>Unlimited rooms</li><li>Dedicated engineer</li><li>Seasonal re-composition</li><li>10 years of care</li></ul>
+        <a href="#configure" data-edition="estate">Configure Estate →</a></article>
+    </div>
+    <blockquote class="pull reveal"><p>“Guests ask where the system is. That is the whole review.”</p><footer>— Architect, residence in Alibaug</footer></blockquote>
+  </section>
+
+  <section class="section ledger-sec" id="ledger">
+    <div class="sec-head reveal"><span class="sec-no">V.</span><h2>The house ledger,<br/><em>kept quietly.</em></h2>
+      <p>A residence should account for itself. Set the city, the size of the house and the bill you pay today, and the ledger composes the saving Nestora would hold — hour by hour, season by season.</p></div>
+    <div class="config-grid">
+      <form class="config-form reveal" id="ledgerForm"><label class="lf-hp" aria-hidden="true">Leave this field empty<input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></label>
+        <fieldset><legend>City and climate</legend>
+          <div class="choice-row city-row" role="radiogroup" aria-label="City and climate">
+            <button type="button" class="choice city-choice is-on" data-city="mumbai" role="radio" aria-checked="true"><img src="./src/assets/residence-dusk.jpg" alt="Nestora residence at dusk in coastal light"/ loading="lazy" decoding="async"><span>Mumbai<small>Coastal heat · ₹11.5 a unit</small></span></button>
+            <button type="button" class="choice city-choice" data-city="bengaluru" role="radio" aria-checked="false"><img src="./src/assets/room-garden.jpg" alt="Garden reflecting pool and olive trees in mild evening light"/ loading="lazy" decoding="async"><span>Bengaluru<small>Mild plateau · ₹9.2 a unit</small></span></button>
+            <button type="button" class="choice city-choice" data-city="goa" role="radio" aria-checked="false"><img src="./src/assets/room-evening.jpg" alt="Sleeping room opening to the garden in sea air at dusk"/ loading="lazy" decoding="async"><span>Goa<small>Sea air · ₹7.8 a unit</small></span></button>
+            <button type="button" class="choice city-choice" data-city="delhi" role="radio" aria-checked="false"><img src="./src/assets/scene-room.jpg" alt="Evening living room with the brass dial in the foreground"/ loading="lazy" decoding="async"><span>Delhi<small>Hot summers · ₹8.5 a unit</small></span></button>
+          </div></fieldset>
+        <div class="field">
+          <label for="ledgerArea">Floor area <output id="ledgerAreaOut">2,800 sq ft</output></label>
+          <input id="ledgerArea" type="range" min="800" max="8000" step="100" value="2800"/>
+          <div class="range-scale"><span>800 sq ft</span><span>8,000 sq ft</span></div>
+        </div>
+        <div class="field">
+          <label for="ledgerBill">Electricity bill today <output id="ledgerBillOut">₹38,000 a month</output></label>
+          <input id="ledgerBill" type="range" min="5000" max="150000" step="1000" value="38000"/>
+          <div class="range-scale"><span>₹5,000</span><span>₹1,50,000</span></div>
+        </div>
+        <div class="field">
+          <label for="ledgerHours">Hours lived in each day <output id="ledgerHoursOut">16 hours</output></label>
+          <input id="ledgerHours" type="range" min="6" max="24" step="1" value="16"/>
+          <div class="range-scale"><span>6 hours</span><span>All day</span></div>
+        </div>
+        <fieldset><legend>Energy measures</legend>
+          <div class="toggle-list">
+            <label class="toggle"><span>Adaptive shading<small>Glass that dims before the room warms</small></span><input type="checkbox" data-measure="shading" checked/><i></i></label>
+            <label class="toggle"><span>Rooftop solar pairing<small>Daylight composed into the house first</small></span><input type="checkbox" data-measure="solar"/><i></i></label>
+            <label class="toggle"><span>Battery reserve<small>The evening peak carried by the afternoon</small></span><input type="checkbox" data-measure="battery"/><i></i></label>
+          </div></fieldset>
+      </form>
+      <aside class="ledger-result reveal" aria-live="polite">
+        <div class="scene-frame">
+          <img id="ledgerImg" src="./src/assets/residence-dusk.jpg" alt="The chosen city residence, lit for the selected hour"/ loading="lazy" decoding="async">
+          <div class="scene-tint" id="ledgerTint"></div>
+          <p class="scene-caption"><span id="ledgerCityName">Mumbai</span><span id="ledgerHourMeta">19:00 · Evening</span></p>
+        </div>
+        <p class="result-label">Estimated monthly saving</p>
+        <p class="result-price" id="ledgerSaving">₹11,765</p>
+        <p class="result-sub" id="ledgerSub">Your ledger updates as you compose it.</p>
+        <ul class="result-lines" id="ledgerLines"></ul>
+        <div class="ledger-curve">
+          <p class="curve-label">The day, in load</p>
+          <svg id="ledgerCurve" viewBox="0 0 320 124" role="img" aria-label="Line chart comparing the hourly electricity load of a conventional house with a Nestora residence across one day">
+            <path id="curveArea" d=""></path>
+            <path id="curveBase" d=""></path>
+            <path id="curveNest" d=""></path>
+            <circle id="curveDot" r="4" cx="254" cy="40"></circle>
+          </svg>
+          <p class="curve-legend"><span class="legend-base">Conventional house</span><span class="legend-nest">Nestora residence</span></p>
+        </div>
+        <div class="field ledger-hour">
+          <label for="ledgerHour">Walk the day <output id="ledgerHourOut">19:00</output></label>
+          <input id="ledgerHour" type="range" min="0" max="23" step="1" value="19"/>
+          <div class="range-scale"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div>
+        </div>
+        <p class="ledger-state" id="ledgerState"></p>
+        <div class="ledger-actions">
+          <button class="btn-line ledger-play" id="ledgerPlay" type="button">Walk the day</button>
+          <button class="btn-solid wide" id="ledgerAdd" type="button">Add this ledger to my viewing request</button>
+        </div>
+        <p class="fine" id="ledgerNote">Estimates rest on the tariff and climate of the chosen city and on measured Nestora residences. The survey confirms the ledger for your house, line by line.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section enquire-sec" id="enquire">
+    <div class="sec-head reveal"><span class="sec-no">VI.</span><h2>Begin with<br/><em>a viewing.</em></h2>
+      <p>Walk a finished residence at dusk, turn the dial yourself, then decide. We reply within one working day.</p></div>
+    <div class="enquire-grid">
+      <div class="faq reveal">
+        <details><summary>Fitting Nestora to a finished home</summary><p>Yes — Edition A is designed for it. Wireless dials and concealed drivers go into existing joinery with no chasing of walls. Full editions are best specified before plaster.</p></details>
+        <details><summary>When the internet goes down</summary><p>Nothing you would notice. Scenes, climate and security run locally in the house. The connection is only for remote viewing and care visits.</p></details>
+        <details><summary>The Nestora app</summary><p>There is, for those who want it. Most residents stop opening it within a month — the dial and the hour do the work.</p></details>
+        <details><summary>Care and maintenance</summary><p>We do, under the care period in your edition: seasonal scene tuning, firmware, and a named engineer who knows your house.</p></details>
+      </div>
+      <form class="enquire-form reveal" id="enquireForm" novalidate><label class="lf-hp" aria-hidden="true">Leave this field empty<input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></label>
+        <label>Your name<input name="name" required autocomplete="name"/></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"/></label>
+        <label>Residence city<input name="city" autocomplete="address-level2"/></label>
+        <label>Edition of interest<select name="edition"><option>Composed — Edition B</option><option>Quiet — Edition A</option><option>Estate — Edition C</option><option>Not yet decided</option></select></label>
+        <label>Anything we should know<textarea name="message" rows="3"></textarea></label>
+        <button class="btn-solid wide" type="submit">Request a private viewing</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><h2>Nestora Smart Homes</h2><p>An original, rebrand-ready website. Change the name, prices and details in one data file and make it yours.</p>
-<p><a href="#catalogue-section">Catalogue</a> · <a href="#packages-section">Packages</a> · <a href="#enquiry-section">Enquire</a></p>
-<p><small>Demonstration brand created for portfolio purposes. No real orders are processed.</small></p></div></footer>
-<div class="drawer" id="drawer" role="dialog" aria-label="Basket"><div class="drawer-panel">
-<button class="chip" id="basket-close">Close ✕</button><h2>Your basket</h2><div id="basket-items"></div>
-<div class="result" id="basket-total" style="margin:20px 0"></div>
-<form id="checkout"><label>Name <input required autocomplete="name"/></label>
-<label>Email <input type="email" required autocomplete="email"/></label>
-<button class="btn" type="submit">Create order summary</button></form></div></div>
-<div class="toast" id="toast" role="status"></div>
-<script type="module" src="/src/main.ts"></script></body></html>
+<footer class="footer">
+  <p class="footer-word" data-parallax="-0.06">Nestora</p>
+  <div class="footer-row">
+    <span>The quiet house — designed, installed and cared for by one studio.</span>
+    <nav><a href="#philosophy">Philosophy</a><a href="#configure">Configure</a><a href="#ledger">Ledger</a><a href="#enquire">Viewing</a></nav>
+    <span><a href="mailto:studio@nestorahomes.in">studio@nestorahomes.in</a> · Mumbai · Bengaluru · Goa<br/>© MMXXVI Nestora Studio</span>
+  </div>
+</footer>
+<script type="module" src="/src/main.ts"></script>
+<noscript><p style="padding:1rem;text-align:center">This experience needs JavaScript for booking, galleries and live pricing. Please enable JavaScript, or contact us by email and we will help directly.</p></noscript>
+<!--MOTION-LAYER-V1-->
+<style id="motion-layer-v1">
+html{scroll-behavior:smooth}html,body{overflow-x:clip!important}
+#m-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99999;background:linear-gradient(90deg,#d4af37,#fff2b0,#d4af37);box-shadow:0 0 12px #d4af3788;pointer-events:none}
+.m-reveal{opacity:0;transform:translateY(34px) rotateX(6deg);transform-origin:50% 100%;transition:opacity .85s cubic-bezier(.22,1,.36,1),transform .85s cubic-bezier(.22,1,.36,1);will-change:opacity,transform}
+.m-reveal.m-in{opacity:1;transform:none}
+.m-hero-in{animation:mHero 1.1s cubic-bezier(.22,1,.36,1) both}
+@keyframes mHero{from{opacity:0;transform:translateY(44px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}
+.m-particle{position:absolute;border-radius:50%;background:radial-gradient(circle,#ffe9a8,#d4af3700 70%);pointer-events:none;animation:mFloat linear infinite;z-index:1}
+@keyframes mFloat{0%{transform:translateY(20px);opacity:0}15%{opacity:.9}100%{transform:translateY(-46vh);opacity:0}}
+.m-tilt{transition:transform .35s cubic-bezier(.22,1,.36,1);transform-style:preserve-3d;position:relative}
+.m-tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);transform:translateX(-120%);transition:transform .8s ease;pointer-events:none;overflow:hidden}
+.m-tilt:hover::after{transform:translateX(120%)}
+a[class*="btn"],button[class*="btn"],a[class*="cta"],button{position:relative;overflow:hidden}
+a[class*="btn"]::before,button[class*="btn"]::before,a[class*="cta"]::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:mShine 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes mShine{0%,55%{left:-80%}85%,100%{left:130%}}
+img.m-zoom{transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+img.m-zoom:hover{transform:scale(1.06)}
+.m-gallery{transition:transform .3s ease-out;will-change:transform}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.m-reveal{opacity:1;transform:none;transition:none}.m-hero-in,.m-particle,a[class*="btn"]::before{animation:none!important}.m-particle{display:none}}
+</style>
+<script id="motion-layer-v1-js">
+(function(){if(window.__motionLayerV1)return;window.__motionLayerV1=1;
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var bar=document.createElement('div');bar.id='m-progress';document.body.appendChild(bar);
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-innerHeight)*100)+'%';},{passive:true});
+var h1=document.querySelector('h1');if(h1&&!reduced)h1.classList.add('m-hero-in');
+// floating particles in first section/header
+var hero=document.querySelector('section,header,main');if(hero&&!reduced){if(getComputedStyle(hero).position==='static')hero.style.position='relative';for(var i=0;i<22;i++){var p=document.createElement('span');p.className='m-particle';var s=4+Math.random()*10;p.style.cssText='width:'+s+'px;height:'+s+'px;left:'+(Math.random()*96)+'%;bottom:'+(Math.random()*30)+'%;animation-duration:'+(5+Math.random()*7)+'s;animation-delay:'+(-Math.random()*8)+'s';hero.appendChild(p);}}
+// scroll reveal stagger
+var sel='h2,h3,section article,article,.card,[class*="card"],[class*="tile"],figure,li';
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return e.offsetParent!==null&&e.getBoundingClientRect().height>0;}).slice(0,220);
+if(reduced){els.forEach(function(e){e.classList.add('m-in')});}
+else{els.forEach(function(e,i){e.classList.add('m-reveal');e.style.transitionDelay=((i%6)*70)+'ms';});
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('m-in');io.unobserve(x.target);}});},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
+els.forEach(function(e){io.observe(e);});
+setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('m-in');});},1600);}
+// parallax hero images + gallery zoom/skew
+var imgs=[].slice.call(document.querySelectorAll('img'));imgs.forEach(function(im){im.classList.add('m-zoom');});
+var heroImgs=imgs.slice(0,3);
+if(!reduced){var tick=false;addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){heroImgs.forEach(function(im){var r=im.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)im.style.translate='0 '+Math.max(-24,Math.min(24,(innerHeight/2-r.top-innerHeight/2)*.04))+'px';});tick=false;});},{passive:true});}
+document.querySelectorAll('[class*="gallery"],[class*="rail"],[class*="track"],[class*="marquee"]').forEach(function(g){g.classList.add('m-gallery');var last=g.scrollLeft||0;g.addEventListener('scroll',function(){var v=(g.scrollLeft-last);last=g.scrollLeft;g.style.transform='skewX('+Math.max(-3,Math.min(3,-v*.06))+'deg)';clearTimeout(g._mt);g._mt=setTimeout(function(){g.style.transform='';},140);},{passive:true});});
+// counters (pure numeric leaf text only)
+document.querySelectorAll('strong,b,span,div,p').forEach(function(e){if(e.children.length)return;var t=(e.textContent||'').trim();var m=t.match(/^([\d,]{1,7})(\+|%|k|K)?$/);if(!m)return;var target=parseInt(m[1].replace(/,/g,''),10);if(!target||target>999999)return;var suffix=m[2]||'';var done=false;var o=new IntersectionObserver(function(en){if(en[0].isIntersecting&&!done){done=true;o.disconnect();if(reduced){e.textContent=t;return;}var st=performance.now();(function step(n){var k=Math.min(1,(n-st)/1400);k=1-Math.pow(1-k,3);e.textContent=Math.round(target*k).toLocaleString('en-IN')+suffix;if(k<1)requestAnimationFrame(step);else e.textContent=t;})(st);}});o.observe(e);});
+// card tilt (pointer only)
+if(!reduced){var tiltEls=document.querySelectorAll('article,.card,[class*="card"],[class*="panel"],[class*="product"],[class*="plan"]');if(!tiltEls.length)tiltEls=document.querySelectorAll('section>div,main>div');tiltEls.forEach(function(c){c.classList.add('m-tilt');c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();var x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg) translateY(-4px)';});c.addEventListener('pointerleave',function(){c.style.transform='';});});}
+// magnetic CTA
+if(!reduced){document.querySelectorAll('a[class*="btn"],a[class*="cta"],button[class*="btn"]').forEach(function(b){b.addEventListener('pointermove',function(ev){var r=b.getBoundingClientRect();b.style.translate=((ev.clientX-r.left-r.width/2)*.18)+'px '+((ev.clientY-r.top-r.height/2)*.28)+'px';});b.addEventListener('pointerleave',function(){b.style.translate='';});});}
+// modal / FAQ morph + marquee
+document.querySelectorAll('details,[class*="faq"],[class*="accordion"]').forEach(function(f){f.classList.add('m-faq');f.addEventListener('click',function(){f.animate([{transform:'scale(.995)'},{transform:'scale(1)'}],{duration:320,easing:'cubic-bezier(.22,1,.36,1)'});});});
+document.querySelectorAll('dialog,[class*="modal"],[class*="dialog"],[class*="lightbox"],[class*="drawer"],[class*="sheet"]').forEach(function(m){m.classList.add('m-modal');new MutationObserver(function(){if(m.open||m.classList.contains('open')||m.classList.contains('active')||getComputedStyle(m).display!=='none')m.animate([{opacity:0,transform:'translateY(26px) scale(.97)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.22,1,.36,1)'});}).observe(m,{attributes:true,attributeFilter:['open','class','style']});});
+document.querySelectorAll('[class*="marquee"],[class*="ticker"]').forEach(function(m){m.classList.add('m-marquee');if(!reduced&&m.children.length)m.animate([{transform:'translateX(0)'},{transform:'translateX(-2%)'}],{duration:6000,direction:'alternate',iterations:Infinity,easing:'ease-in-out'});});
+
+})();
+</script>
+<!--/MOTION-LAYER-V1-->
+<nav id="lf-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav>
+
+<!-- launch-fix-v1 -->
+<style id="launch-fix-style">
+:focus-visible{outline:3px solid #d9b45b;outline-offset:3px}
+#lf-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;background:#10251e;color:#f5eedd;border:1px solid #d9b45b;border-radius:16px;padding:16px 18px;font:15px/1.5 system-ui,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.35);display:none;max-width:680px;margin:auto}
+#lf-cookie a{color:#f0cd78}#lf-cookie button{margin:10px 8px 0 0;padding:10px 18px;border-radius:999px;border:1px solid #d9b45b;cursor:pointer;font-weight:700}
+#lf-cookie .lf-accept{background:#d9b45b;color:#10251e}#lf-cookie .lf-decline{background:transparent;color:#f5eedd}
+#lf-legal{padding:22px 16px;text-align:center;font:14px system-ui,sans-serif}
+#lf-legal a{margin:0 10px}
+.lf-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<div id="lf-cookie" role="dialog" aria-label="Cookie consent"><strong>Cookies</strong><br>We use essential storage for site preferences. Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>.<br><button type="button" class="lf-accept" id="lf-accept">Accept</button><button type="button" class="lf-decline" id="lf-decline">Decline</button></div>
+<script id="launch-fix-script">
+(function(){
+  // Analytics hook: owner sets a real ID here at deploy time. No ID is invented.
+  window.__ANALYTICS_ID__ = window.__ANALYTICS_ID__ || null;
+  var box=document.getElementById('lf-cookie');
+  try{
+    if(box && !localStorage.getItem('lf-cookie-consent')) box.style.display='block';
+    function set(v){try{localStorage.setItem('lf-cookie-consent',v)}catch(e){} if(box)box.style.display='none';}
+    var a=document.getElementById('lf-accept'), d=document.getElementById('lf-decline');
+    if(a)a.addEventListener('click',function(){set('accepted')});
+    if(d)d.addEventListener('click',function(){set('declined')});
+  }catch(e){ if(box)box.style.display='block'; }
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(ev){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp && hp.value){ev.preventDefault();return;}
+      var bad=null;
+      f.querySelectorAll('[required]').forEach(function(el){ if(!bad && !String(el.value||'').trim()) bad=el; });
+      var em=f.querySelector('input[type="email"]');
+      if(!bad && em && em.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value)) bad=em;
+      if(bad){ev.preventDefault();bad.focus();bad.setAttribute('aria-invalid','true');}
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
